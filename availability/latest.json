@@ -1,7 +1,7 @@
 {
   "salon": "HANNAH名古屋",
   "salonId": "H000541642",
-  "checkedAt": "2026-12-07T04:24:42.379Z",
+  "checkedAt": "2026-12-08T08:24:42.653Z",
   "source": "https://beauty.hotpepper.jp/slnH000541642/coupon/",
   "status": "partial",
   "categories": {
@@ -24,13 +24,11 @@
         "score": 140,
         "url": "https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000541642&couponId=CP00000010247587&add=0&addMenu=0&rootCd=10"
       },
-      "availableSlotCount": 47,
+      "availableSlotCount": 38,
       "dates": [
         {
           "dateLabel": "2026-12-08",
           "times": [
-            "16:30",
-            "17:00",
             "17:30",
             "18:00"
           ]
@@ -38,11 +36,6 @@
         {
           "dateLabel": "2026-12-09",
           "times": [
-            "10:30",
-            "11:00",
-            "11:30",
-            "12:00",
-            "12:30",
             "13:00",
             "13:30"
           ]
@@ -61,7 +54,16 @@
             "11:00",
             "11:30",
             "12:00",
-            "12:30"
+            "12:30",
+            "15:30",
+            "16:00"
+          ]
+        },
+        {
+          "dateLabel": "2026-12-12",
+          "times": [
+            "15:30",
+            "16:00"
           ]
         },
         {
@@ -76,12 +78,6 @@
         {
           "dateLabel": "2026-12-15",
           "times": [
-            "11:30",
-            "12:00",
-            "12:30",
-            "13:00",
-            "13:30",
-            "14:00",
             "14:30",
             "15:00",
             "18:00"
@@ -127,18 +123,6 @@
       "slots": [
         {
           "dateLabel": "2026-12-08",
-          "time": "16:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1630"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "17:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1700"
-        },
-        {
-          "dateLabel": "2026-12-08",
           "time": "17:30",
           "status": "◎",
           "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1730"
@@ -148,36 +132,6 @@
           "time": "18:00",
           "status": "◎",
           "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1800"
-        },
-        {
-          "dateLabel": "2026-12-09",
-          "time": "10:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261209&rsvRequestTime1=1030"
-        },
-        {
-          "dateLabel": "2026-12-09",
-          "time": "11:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261209&rsvRequestTime1=1100"
-        },
-        {
-          "dateLabel": "2026-12-09",
-          "time": "11:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261209&rsvRequestTime1=1130"
-        },
-        {
-          "dateLabel": "2026-12-09",
-          "time": "12:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261209&rsvRequestTime1=1200"
-        },
-        {
-          "dateLabel": "2026-12-09",
-          "time": "12:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261209&rsvRequestTime1=1230"
         },
         {
           "dateLabel": "2026-12-09",
@@ -234,6 +188,30 @@
           "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1230"
         },
         {
+          "dateLabel": "2026-12-11",
+          "time": "15:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1530"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "16:00",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1600"
+        },
+        {
+          "dateLabel": "2026-12-12",
+          "time": "15:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261212&rsvRequestTime1=1530"
+        },
+        {
+          "dateLabel": "2026-12-12",
+          "time": "16:00",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261212&rsvRequestTime1=1600"
+        },
+        {
           "dateLabel": "2026-12-13",
           "time": "10:30",
           "status": "◎",
@@ -256,42 +234,6 @@
           "time": "12:00",
           "status": "◎",
           "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261213&rsvRequestTime1=1200"
-        },
-        {
-          "dateLabel": "2026-12-15",
-          "time": "11:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261215&rsvRequestTime1=1130"
-        },
-        {
-          "dateLabel": "2026-12-15",
-          "time": "12:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261215&rsvRequestTime1=1200"
-        },
-        {
-          "dateLabel": "2026-12-15",
-          "time": "12:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261215&rsvRequestTime1=1230"
-        },
-        {
-          "dateLabel": "2026-12-15",
-          "time": "13:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261215&rsvRequestTime1=1300"
-        },
-        {
-          "dateLabel": "2026-12-15",
-          "time": "13:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261215&rsvRequestTime1=1330"
-        },
-        {
-          "dateLabel": "2026-12-15",
-          "time": "14:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261215&rsvRequestTime1=1400"
         },
         {
           "dateLabel": "2026-12-15",
@@ -421,20 +363,8 @@
         "score": 185,
         "url": "https://beauty.hotpepper.jp/CSP/bt/reserve/?storeId=H000541642&couponId=CP00000008483011&add=0&addMenu=0&rootCd=10"
       },
-      "availableSlotCount": 130,
+      "availableSlotCount": 126,
       "dates": [
-        {
-          "dateLabel": "2026-12-08",
-          "times": [
-            "13:00",
-            "13:30",
-            "14:00",
-            "14:30",
-            "15:00",
-            "15:30",
-            "16:00"
-          ]
-        },
         {
           "dateLabel": "2026-12-09",
           "times": [
@@ -459,12 +389,6 @@
             "11:00",
             "11:30",
             "12:00",
-            "12:30",
-            "13:00",
-            "13:30",
-            "14:00",
-            "14:30",
-            "15:00",
             "15:30",
             "16:00"
           ]
@@ -474,6 +398,15 @@
           "times": [
             "10:30",
             "11:00",
+            "11:30",
+            "12:00",
+            "12:30",
+            "13:00",
+            "13:30",
+            "14:00",
+            "14:30",
+            "15:00",
+            "15:30",
             "16:00"
           ]
         },
@@ -616,48 +549,6 @@
       ],
       "slots": [
         {
-          "dateLabel": "2026-12-08",
-          "time": "13:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1300"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "13:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1330"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "14:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1400"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "14:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1430"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "15:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1500"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "15:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1530"
-        },
-        {
-          "dateLabel": "2026-12-08",
-          "time": "16:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261208&rsvRequestTime1=1600"
-        },
-        {
           "dateLabel": "2026-12-09",
           "time": "10:30",
           "status": "◎",
@@ -755,42 +646,6 @@
         },
         {
           "dateLabel": "2026-12-10",
-          "time": "12:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1230"
-        },
-        {
-          "dateLabel": "2026-12-10",
-          "time": "13:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1300"
-        },
-        {
-          "dateLabel": "2026-12-10",
-          "time": "13:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1330"
-        },
-        {
-          "dateLabel": "2026-12-10",
-          "time": "14:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1400"
-        },
-        {
-          "dateLabel": "2026-12-10",
-          "time": "14:30",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1430"
-        },
-        {
-          "dateLabel": "2026-12-10",
-          "time": "15:00",
-          "status": "◎",
-          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1500"
-        },
-        {
-          "dateLabel": "2026-12-10",
           "time": "15:30",
           "status": "◎",
           "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261210&rsvRequestTime1=1530"
@@ -812,6 +667,60 @@
           "time": "11:00",
           "status": "◎",
           "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1100"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "11:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1130"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "12:00",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1200"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "12:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1230"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "13:00",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1300"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "13:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1330"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "14:00",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1400"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "14:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1430"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "15:00",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1500"
+        },
+        {
+          "dateLabel": "2026-12-11",
+          "time": "15:30",
+          "status": "◎",
+          "href": "https://beauty.hotpepper.jp/CSP/bt/reserve/afterSchedule?storeId=H000541642&rsvRequestDate1=20261211&rsvRequestTime1=1530"
         },
         {
           "dateLabel": "2026-12-11",
@@ -1397,7 +1306,7 @@
         }
       ],
       "note": "HPB公開予約画面の○/◎/△を空席として取得",
-      "pageHint": "HOT PEPPER Beauty 国内最大級のヘアサロン ・リラク＆ビューティーサロン検索・予約サイト PRODUCED BY RECRUIT 国内最大級のヘアサロン ・リラク＆ビューティーサロン検索・予約サイト ヘルプ マイページ 美容院・美容室・ヘアサロン検索トップ ヘアサロン ヘアスタイル ネイル・まつげサロン ネイルカタログ リラクサロン エステサロン 美容クリニック 総合トップ > 美容院・美容室・ヘアサロン検索トップ > 東海トップ > 名駅・栄・金山・御器所・本山・大曽根トップ > HANNAH名古屋 プルシールエクステ直営サロン【ハンナ】 即時予約 HANNAH名古屋 プルシールエクステ直営サロン【ハンナ】 ハンナ ナゴヤ プルシールエクステチョクエイサロン STEP1 クーポン・メニューを選ぶ STEP2 日時を指定する STEP3 お客様情報入力 STEP4 予約内容の確認 予約完了 選択済クーポン・メニュー 施術時間合計（目安）：3時間 再来 スタイリスト指定 エクステ取外し+極つやカラー 13,000円 ¥13,000 指名料 ¥0 来店日条件： 指定なし 対象スタイリスト： HANNAH NAGOYA、atsuki 、ikki 、Yukino その他条件： Ai担当不可 スタイリストを指名 特定のスタイリストの指名が必須のクーポンです。 HANNAH NAGOYA atsuki ikki Yukino HANNAH NAGOYA スタイリスト（歴4年） 指名料：¥0 店長Ai 以外のスタッフが施術します 店長Ai指名が不可のメニューです。店長AI以外のスタッフが施術します 詳細を見る 日時を選択 前の一週間 2026年12月 次の一週間 7 (月) 8 (火) 9 (水) 10 (木) 11 (金) 12 (土) 13 (日) 14 (月) 15"
+      "pageHint": "HOT PEPPER Beauty 国内最大級のヘアサロン ・リラク＆ビューティーサロン検索・予約サイト PRODUCED BY RECRUIT 国内最大級のヘアサロン ・リラク＆ビューティーサロン検索・予約サイト ヘルプ マイページ 美容院・美容室・ヘアサロン検索トップ ヘアサロン ヘアスタイル ネイル・まつげサロン ネイルカタログ リラクサロン エステサロン 美容クリニック 総合トップ > 美容院・美容室・ヘアサロン検索トップ > 東海トップ > 名駅・栄・金山・御器所・本山・大曽根トップ > HANNAH名古屋 プルシールエクステ直営サロン【ハンナ】 即時予約 HANNAH名古屋 プルシールエクステ直営サロン【ハンナ】 ハンナ ナゴヤ プルシールエクステチョクエイサロン STEP1 クーポン・メニューを選ぶ STEP2 日時を指定する STEP3 お客様情報入力 STEP4 予約内容の確認 予約完了 選択済クーポン・メニュー 施術時間合計（目安）：3時間 再来 スタイリスト指定 エクステ取外し+極つやカラー 13,000円 ¥13,000 指名料 ¥0 来店日条件： 指定なし 対象スタイリスト： HANNAH NAGOYA、atsuki 、ikki 、Yukino その他条件： Ai担当不可 スタイリストを指名 特定のスタイリストの指名が必須のクーポンです。 HANNAH NAGOYA atsuki ikki Yukino HANNAH NAGOYA スタイリスト（歴4年） 指名料：¥0 店長Ai 以外のスタッフが施術します 店長Ai指名が不可のメニューです。店長AI以外のスタッフが施術します 詳細を見る 日時を選択 前の一週間 2026年12月 次の一週間 8 (火) 9 (水) 10 (木) 11 (金) 12 (土) 13 (日) 14 (月) 15 (火) 1"
     }
   }
 }
